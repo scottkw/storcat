@@ -90,7 +90,7 @@ The plan specified mapping `secrets.APPLE_ID` to env var `APPLE_ID_EMAIL` (match
 ## Checkpoint Completed (Task 3)
 
 Task 3 human-verify checkpoint approved:
-1. `APPLE_ID` secret set in GitHub `release` environment (kenscott@gmail.com)
+1. `APPLE_ID` secret set in GitHub `release` environment (Apple ID email)
 2. Apple Developer agreement re-accepted (was expired, caused 403 on first two CI runs)
 3. Full pipeline verified end-to-end via CI run 23677752782 (tag v99.0.1-test) — all steps green
 
