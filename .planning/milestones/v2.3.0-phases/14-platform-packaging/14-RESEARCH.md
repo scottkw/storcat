@@ -213,7 +213,7 @@ deb-pkg/
 Package: storcat
 Version: 2.2.0
 Architecture: amd64
-Maintainer: Ken Scott <kenscott@gmail.com>
+Maintainer: Ken Scott <support@eightabyte.com>
 Description: Storage Media Cataloging Tool
  StorCat creates, browses, and searches directory catalogs.
  Generates JSON and HTML representations of directory trees.
@@ -244,7 +244,7 @@ cat > "$PKG_DIR/DEBIAN/control" << EOF
 Package: storcat
 Version: ${VERSION_CLEAN}
 Architecture: ${ARCH}
-Maintainer: Ken Scott <kenscott@gmail.com>
+Maintainer: Ken Scott <support@eightabyte.com>
 Description: Storage Media Cataloging Tool
  StorCat creates, browses, and searches directory catalogs.
  Generates JSON and HTML representations of directory trees.
@@ -394,7 +394,7 @@ Not applicable — this is a CI/CD packaging phase with no runtime state, databa
     cp build/linux/storcat.desktop "$PKG_DIR/usr/share/applications/storcat.desktop"
     cp build/appicon.png "$PKG_DIR/usr/share/pixmaps/storcat.png"
     chmod 755 "$PKG_DIR/usr/bin/StorCat"
-    printf "Package: storcat\nVersion: %s\nArchitecture: %s\nMaintainer: Ken Scott <kenscott@gmail.com>\nDescription: Storage Media Cataloging Tool\n StorCat creates, browses, and searches directory catalogs.\nDepends: libgtk-3-0, libwebkit2gtk-4.0-37\nSection: utils\nPriority: optional\n" \
+    printf "Package: storcat\nVersion: %s\nArchitecture: %s\nMaintainer: Ken Scott <support@eightabyte.com>\nDescription: Storage Media Cataloging Tool\n StorCat creates, browses, and searches directory catalogs.\nDepends: libgtk-3-0, libwebkit2gtk-4.0-37\nSection: utils\nPriority: optional\n" \
       "$VERSION_CLEAN" "$ARCH" > "$PKG_DIR/DEBIAN/control"
     dpkg-deb --root-owner-group --build "$PKG_DIR" \
       "build/bin/storcat_${VERSION_CLEAN}_${ARCH}.deb"
