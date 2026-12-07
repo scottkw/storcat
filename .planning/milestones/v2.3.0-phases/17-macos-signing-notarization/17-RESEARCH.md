@@ -240,7 +240,7 @@ The Electron-era entitlements plist (referenced in CLAUDE.md as `build/entitleme
 
 **What goes wrong:** `xcrun notarytool store-credentials` requires three inputs: `--apple-id`, `--team-id`, `--password`. Phase 16 documented secrets as `APPLE_NOTARIZATION_PASSWORD` and `APPLE_TEAM_ID`, but did not explicitly name a secret for the Apple ID email address.
 **Why it happens:** Phase 16 research assumed the Apple ID was known and might be hardcoded or named differently.
-**How to avoid:** Add `APPLE_ID` (the Apple account email) as a 10th secret in the `release` environment, OR confirm the Apple ID (`kenscott@gmail.com` or similar) can be hardcoded in the workflow (not a secret — it's not sensitive). Plan must address this gap.
+**How to avoid:** Add `APPLE_ID` (the Apple account email) as a 10th secret in the `release` environment, OR confirm the Apple ID (the account email) can be hardcoded in the workflow (not a secret — it's not sensitive). Plan must address this gap.
 **Warning signs:** `notarytool store-credentials` fails with "invalid arguments" because `--apple-id` is missing.
 
 ### Pitfall 2: codesign Hangs Without Keychain ACL
